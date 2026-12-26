@@ -19,6 +19,7 @@ import MiSWMeta from '../.vitepress/theme/page-parts/misskey-swmeta.vue'
 
 すべての変更はリポジトリの[変更履歴](https://github.com/zawa-ch/geoplanetary/blob/release/CHANGELOG.md)をご確認ください
 
+<card><div>Butterchurn ビジュアライザー。</div><small>since 2026.12.0-geoplanetary.15</small></card>
 <card><div>ノートフラグ機能。</div><small>since 2026.9.0-geoplanetary.12</small></card>
 <card><div>LCF(Lightweight Context Filter)式によるノートのフィルタ。</div><small>since 2026.9.0-geoplanetary.12</small></card>
 <card><div>ユーザーハンドルとメールアドレスに対するモデレーション機能の強化。</div><small>since 2024.10.1-geoplantery.10</small></card>
